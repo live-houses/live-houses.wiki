@@ -101,6 +101,9 @@ git pull origin main
 git push origin --delete postgresql-implementation
 ```
 
+<img src="https://github.com/live-houses/live-houses/assets/98111143/5daf50f2-7f99-4f77-bae1-9803a70dc44b" width="600" />
+
+
 ## Important notes
 
 - In Trunk-based development, every Task (commit) need to be conceptually self-contained and ready to release!, i.e. each commit should encapsulate a related set of changes. But don't worry about it! You are free to break things, we're all learning here :)
