@@ -29,6 +29,8 @@ Congratulations! You've setup a Task and can start coding/creating your solution
 
 ## Solving the Task: Local setup
 
+Of course you will need to first clone the main repository.
+
 In your local repository, make sure you are on the main branch and have the latest changes:
 
 ```bash
@@ -39,7 +41,7 @@ git checkout main
 git pull origin main
 ```
 
-Now you can create your new short-lived branch to start working on. Try giving it a short and descriptive name.
+Now you can create your new short-lived branch to start working on. Try giving it a concise and descriptive name.
 
 ```bash
 git checkout -b postgresql-implementation
