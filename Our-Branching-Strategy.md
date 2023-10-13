@@ -40,4 +40,4 @@ So we will end up with the following branching
 <p align="center"><small>Figure 2: Trunk-based development branching diagram</small></p>
 </p>
 
-Here you can see the concept of short-lived branches in action. They are intended to be fast-reviewed and merged directly to `main` through a Pull Request. After merge has been done, that branch is safely deleted.
+Here you can see the concept of short-lived branches in action. They are intended to be fast-reviewed and merged directly to `main` through a Pull Request. After merge has been done, that branch can be safely deleted.
