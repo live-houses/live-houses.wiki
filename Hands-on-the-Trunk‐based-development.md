@@ -94,4 +94,4 @@ And that's it!
 
 - In Trunk-based development, every Task (commit) need to be conceptually self-contained and ready to release!, i.e. each commit should encapsulate a related set of changes. But don't worry about it! You are free to break things, we're all learning here :)
 
-- You don't always need to go through the entire Task process. Have you found a typo? Wanna add some documentation? Or to apply code style changes that don't break any logic? Merge it **directly** to `main`! That's the main advantage of the Trunk-based development!
+- You don't always need to go through the entire Task process. Have you found a typo? Wanna add some documentation? Or to apply code style changes that doesn't break any logic? Merge it **directly** to `main`! That's the main advantage of the Trunk-based development!
