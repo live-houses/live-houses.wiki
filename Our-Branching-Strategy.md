@@ -39,4 +39,4 @@ So we will end up with the following branching
 <img src="https://github.com/live-houses/live-houses/assets/98111143/a9ce64d2-8881-45be-85a9-8c3b9765ee41" width="700" />
 </p>
 
-Here you can see the concept of short-lived branches in action. They are intended to view fast-reviewed and merged through a Pull Request. After merge has been done, that branch is safely deleted.
+Here you can see the concept of short-lived branches in action. They are intended to view fast-reviewed and merged directly to `main` through a Pull Request. After merge has been done, that branch is safely deleted.
