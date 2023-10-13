@@ -90,7 +90,16 @@ If you linked your Issue correctly (i.e. you set the `closes #5` directive) your
 
 <img src="https://github.com/live-houses/live-houses/assets/98111143/d8495aa2-ea14-465f-bfba-a10cc0eba631" width="300" />
 
-And that's it!
+And that's it! You can safely delete the remote branch.
+
+```bash
+# go back to main and pull the new changes
+git checkout main
+git pull origin main
+
+# safely delete your remote branch
+git push origin --delete postgresql-implementation
+```
 
 ## Important notes
 
