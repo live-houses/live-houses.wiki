@@ -2,12 +2,12 @@ For further info, see [Trunk-based development: 5 minutes overview](https://trun
 
 This is a practical guide to collaborate and start solving tasks for the Livehouse project!
 
-TL;DR to start collaborating, do the following:
-
-- You create a Task in the [live-development Project](https://github.com/orgs/live-houses/projects/1/views/3) and convert it to an issue.
-- In your local repository, you create a new branch with a descriptive name and start working on it.
-- You `git push origin mybranch` your commits and make a Pull request linking the original Task issue.
-- Whether you want to wait for a review or merge your PR directly, remember that it needs to be merged to `main` and marked as 'Done'.
+> TL;DR to start collaborating, do the following:
+> 
+> - You create a Task in the [live-development Project](https://github.com/orgs/live-houses/projects/1/views/3) and convert it to an issue.
+> - In your local repository, you create a new branch with a descriptive name and start working on it.
+> - You `git push origin mybranch` your commits and make a Pull request linking the original Task issue.
+> - Whether you want to wait for a review or merge your PR directly, remember that it needs to be merged to `main` and marked as 'Done'.
 
 ## Creating the Task
 
