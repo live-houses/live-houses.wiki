@@ -17,7 +17,7 @@ TL;DR to start collaborating, do the following:
 
 Let's say you want to implement a PostgreSQL connection for the Livehouse project.
 
-First, and very important, we go to the [Project board](https://github.com/orgs/live-houses/projects/1/views/3) and create a new Item in the Todo column:
+First, and very important, go to the [Project board](https://github.com/orgs/live-houses/projects/1/views/3) and create a new Item in the Todo column:
 
 <img src="https://github.com/live-houses/live-houses/assets/98111143/b60268d1-e970-470b-acba-ae4bfc126097" width="300" />
 
